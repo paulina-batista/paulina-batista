@@ -97,15 +97,6 @@ Tenho conhecimentos em SQL, modelagem e gerenciamento de bancos de dados, além 
   <img height="165" src="https://streak-stats.demolab.com?user=paulina-batista&theme=dark&hide_border=true&background=0D1117&ring=8C253E&fire=C99A4E&currStreakLabel=C99A4E&sideLabels=E6E6E6&dates=888888" />
 </div>
 
-📈 Atividade no GitHub
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=paulina-batista&bg_color=0D1117&color=E6E6E6&line=8C253E&point=C99A4E&area=true&area_color=400000&hide_border=true&custom_title=Histórico%20de%20Contribuições" width="100%" />
-</div>
----
-
-<div align="center">
-
 <sub>Aprendendo, analisando dados e construindo soluções. ♡</sub>
 
 </div>
