@@ -24,7 +24,7 @@
 
 Olá! Sou **Paulina**, estudante de Análise e Desenvolvimento de Sistemas, com interesse em Engenharia de Software e foco em Banco de Dados e Análise de Dados.
 
-Tenho conhecimentos em SQL, modelagem e gerenciamento de bancos de dados, além de interesse em análise de sistemas e gestão de projetos. Busco aprofundar minha atuação na área de dados, desenvolvendo habilidades em consultas, estruturação e manipulação de informações.
+Conhecimentos em SQL, modelagem e gerenciamento de bancos de dados, além de interesse em análise de sistemas e gestão de projetos. 
 
 <br>
 
@@ -32,10 +32,10 @@ Tenho conhecimentos em SQL, modelagem e gerenciamento de bancos de dados, além 
 
 • Banco de Dados e linguagem SQL
 • Modelagem e organização de dados
-• Análise e interpretação de informações
+
 • Desenvolvimento Web
 • Gestão de Projetos e metodologias ágeis
-• Aprendizado e aperfeiçoamento contínuo
+
 
 </div>
 
